@@ -1,7 +1,6 @@
-**/node_modules
+/node_modules
 /oh_modules
 /local.properties
-**/.env
 /.idea
 **/build
 /.hvigor
@@ -10,3 +9,5 @@
 /.clang-format
 /.clang-tidy
 **/.test
+/server/node_modules
+/server/.env
