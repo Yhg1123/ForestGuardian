@@ -1,0 +1,16 @@
+{
+  "name": "forest-guardian-api",
+  "version": "1.0.0",
+  "description": "本机 MySQL 后端，供手机/TV 两端同步火情事件",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "init-db": "node -e \"require('dotenv').config(); const mysql=require('mysql2/promise'); const fs=require('fs'); (async()=>{const c=await mysql.createConnection({host:process.env.DB_HOST,user:process.env.DB_USER,password:process.env.DB_PASSWORD}); await c.query(fs.readFileSync('init.sql','utf8')); console.log('DB init ok'); process.exit(0);})().catch(e=>{console.error(e); process.exit(1);})\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  }
+}

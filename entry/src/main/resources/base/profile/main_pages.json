@@ -1,0 +1,14 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/AccountLogin",
+    "pages/Login",
+    "pages/EventList",
+    "pages/EventDetail",
+    "pages/CommandDashboard",
+    "pages/DeviceCollaboration",
+    "pages/CommandCenter",
+    "pages/ManageUsers",
+    "pages/AddEvent"
+  ]
+}
